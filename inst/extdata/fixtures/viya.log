@@ -1,0 +1,8 @@
+1    %put TANDEM_PROBE: sysvlong=&sysvlong;
+TANDEM_PROBE: sysvlong=V.04.00M0P11292023
+TANDEM_PROBE: sysscpl=  Linux  
+TANDEM_PROBE: encoding=utf-8
+tandem
+WARNING: Python returned a deprecation warning.
+TANDEM_PROBE: proc_python=4
+  TANDEM_PROBE: proc_r=0

@@ -1,0 +1,12 @@
+tandem 0.1.1 (R 4.6.1)
+SAS: not connected (ERROR: Unable to connect to the SAS workspace server.)
+  routes: sasr 0.1.5; sas executable not found
+PROC R: unknown
+PROC PYTHON: unknown
+suite:
+  logbook 0.1.0
+  pdv not installed
+  parity 0.1.0
+  runrecord not installed
+  handoff not installed
+  tandemdeploy not installed

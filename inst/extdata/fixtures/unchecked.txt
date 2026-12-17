@@ -1,0 +1,12 @@
+tandem 0.1.1 (R 4.6.1)
+SAS: not checked (pass a SAS session to check)
+  routes: sasr not installed; sas executable not found
+PROC R: unknown
+PROC PYTHON: unknown
+suite:
+  logbook 0.1.0
+  pdv not installed
+  parity 0.1.0
+  runrecord not installed
+  handoff not installed
+  tandemdeploy not installed

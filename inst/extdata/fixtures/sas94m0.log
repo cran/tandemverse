@@ -1,0 +1,40 @@
+1          %put TANDEM_PROBE: sysvlong=&sysvlong;
+TANDEM_PROBE: sysvlong=9.04.01M0P061913
+2          %put TANDEM_PROBE: sysscpl=&sysscpl;
+TANDEM_PROBE: sysscpl=X64_8PRO
+3          %put TANDEM_PROBE: encoding=&sysencoding;
+TANDEM_PROBE: encoding=utf-8
+4          proc python; submit; print("tandem") ; endsubmit; run;
+ERROR: Procedure PYTHON not found.
+
+NOTE: The SAS System stopped processing this step because of errors.
+NOTE: SAS set option OBS=0 and will continue to check statements. 
+      This might cause NOTE: No observations in data set.
+NOTE: PROCEDURE PYTHON used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.01 seconds
+      
+5          %put TANDEM_PROBE: proc_python=&syserr;
+TANDEM_PROBE: proc_python=3000
+
+
+6          proc r; submit; cat("tandem") ; endsubmit; run;
+ERROR: Procedure R not found.
+
+NOTE: The SAS System stopped processing this step because of errors.
+NOTE: PROCEDURE R used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+7          %put TANDEM_PROBE: proc_r=&syserr;
+TANDEM_PROBE: proc_r=3000
+8          options obs=max replace nosyntaxcheck;
+
+
+ERROR: Errors printed on page 1.
+
+NOTE: SAS Institute Inc., SAS Campus Drive, Cary, NC USA 27513-2414
+NOTE: The SAS System used:
+      real time           0.00 seconds
+      cpu time            0.42 seconds
+      

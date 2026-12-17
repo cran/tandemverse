@@ -1,0 +1,7 @@
+name,partner,job,r_package,python_distribution,python_import,sas_package
+logbook,saslogbook,"SAS log as a table: one row per line with type, step, line number and text.",tandemlogbook,tandemlogbook,tandemlogbook,logbook
+pdv,saspdv,"Keep SAS labels, formats, informats and lengths intact between SAS, R and Python.",tandempdv,tandempdv,tandempdv,pdv
+parity,sasparity,"Compare SAS, R and Python results with one call.",tandemparity,tandemparity,tandemparity,parity
+runrecord,sasrecord,"One provenance record per run: versions, options, inputs and outputs.",tandemrunrecord,tandemrunrecord,tandemrunrecord,runrecord
+handoff,sasagent,Experimental: SAShiny contracts as AI tools with restricted permissions.,tandemhandoff,tandemhandoff,tandemhandoff,handoff
+tandemdeploy,sasposit,Publish to Posit Connect and integrate with Positron.,tandemdeploy,tandemdeploy,tandemdeploy,

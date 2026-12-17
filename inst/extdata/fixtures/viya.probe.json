@@ -1,0 +1,13 @@
+{
+  "probe": {
+    "sysvlong": "V.04.00M0P11292023",
+    "sysscpl": "Linux",
+    "encoding": "utf-8",
+    "proc_python": "4",
+    "proc_r": null
+  },
+  "sas_connected": true,
+  "proc_python": true,
+  "proc_r": null,
+  "detail": null
+}

@@ -1,0 +1,54 @@
+{
+  "tandem": "0.1.1",
+  "language": {
+    "name": "Python",
+    "version": "3.12.10"
+  },
+  "sas_connected": true,
+  "sas": {
+    "version": "9.04.01M7P080520",
+    "platform": null,
+    "encoding": "wlatin1",
+    "detail": null,
+    "routes": [
+      {
+        "name": "saspy",
+        "available": true,
+        "detail": "5.100.1"
+      },
+      {
+        "name": "sas executable",
+        "available": true,
+        "detail": "C:/SAS/sas.exe"
+      }
+    ]
+  },
+  "proc_r": false,
+  "proc_python": true,
+  "packages": [
+    {
+      "name": "logbook",
+      "installed": "0.1.0"
+    },
+    {
+      "name": "pdv",
+      "installed": null
+    },
+    {
+      "name": "parity",
+      "installed": "0.1.0"
+    },
+    {
+      "name": "runrecord",
+      "installed": null
+    },
+    {
+      "name": "handoff",
+      "installed": null
+    },
+    {
+      "name": "tandemdeploy",
+      "installed": null
+    }
+  ]
+}

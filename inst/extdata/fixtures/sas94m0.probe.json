@@ -1,0 +1,13 @@
+{
+  "probe": {
+    "sysvlong": "9.04.01M0P061913",
+    "sysscpl": "X64_8PRO",
+    "encoding": "utf-8",
+    "proc_python": "3000",
+    "proc_r": "3000"
+  },
+  "sas_connected": true,
+  "proc_python": false,
+  "proc_r": false,
+  "detail": null
+}

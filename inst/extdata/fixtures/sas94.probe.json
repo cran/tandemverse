@@ -1,0 +1,13 @@
+{
+  "probe": {
+    "sysvlong": "9.04.01M7P080520",
+    "sysscpl": "X64_10PRO",
+    "encoding": "wlatin1",
+    "proc_python": "1012",
+    "proc_r": "1012"
+  },
+  "sas_connected": true,
+  "proc_python": false,
+  "proc_r": false,
+  "detail": null
+}

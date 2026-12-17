@@ -1,0 +1,13 @@
+{
+  "probe": {
+    "sysvlong": null,
+    "sysscpl": null,
+    "encoding": null,
+    "proc_python": null,
+    "proc_r": null
+  },
+  "sas_connected": false,
+  "proc_python": null,
+  "proc_r": null,
+  "detail": "ERROR: Unable to connect to the SAS workspace server."
+}

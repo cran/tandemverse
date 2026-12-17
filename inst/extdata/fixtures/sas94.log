@@ -1,0 +1,17 @@
+1          %put TANDEM_PROBE: sysvlong=&sysvlong;
+TANDEM_PROBE: sysvlong=9.04.01M7P080520
+2          %put TANDEM_PROBE: sysscpl=&sysscpl;
+TANDEM_PROBE: sysscpl=X64_10PRO
+3          %put TANDEM_PROBE: encoding=&sysencoding;
+TANDEM_PROBE: encoding=wlatin1
+4          proc python; submit; print("tandem") ; endsubmit; run;
+ERROR: Procedure PYTHON not found.
+
+NOTE: The SAS System stopped processing this step because of errors.
+5          %put TANDEM_PROBE: proc_python=&syserr;
+TANDEM_PROBE: proc_python=1012
+6          proc r; submit; cat("tandem") ; endsubmit; run;
+ERROR: Procedure R not found.
+7          %put TANDEM_PROBE: proc_r=&syserr;
+TANDEM_PROBE: proc_r=1012
+8          options obs=max replace nosyntaxcheck;

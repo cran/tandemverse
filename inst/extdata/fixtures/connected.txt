@@ -1,0 +1,12 @@
+tandem 0.1.1 (Python 3.12.10)
+SAS: connected, 9.04.01M7P080520 on unknown (encoding wlatin1)
+  routes: saspy 5.100.1; sas executable C:/SAS/sas.exe
+PROC R: not available
+PROC PYTHON: available
+suite:
+  logbook 0.1.0
+  pdv not installed
+  parity 0.1.0
+  runrecord not installed
+  handoff not installed
+  tandemdeploy not installed

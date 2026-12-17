@@ -1,0 +1,11 @@
+tandem 0.1.1 (SAS 9.04.01M7P080520)
+SAS: connected, 9.04.01M7P080520 on X64_10PRO (encoding utf-8)
+PROC R: unknown
+PROC PYTHON: not available
+suite:
+  logbook 0.1.0
+  pdv not installed
+  parity 0.1.0
+  runrecord not installed
+  handoff not installed
+  tandemdeploy not installed

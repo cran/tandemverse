@@ -1,0 +1,43 @@
+{
+  "tandem": "0.1.1",
+  "language": {
+    "name": "SAS",
+    "version": "9.04.01M0P061913"
+  },
+  "sas_connected": true,
+  "sas": {
+    "version": "9.04.01M0P061913",
+    "platform": "X64_8PRO",
+    "encoding": "utf-8",
+    "detail": null,
+    "routes": []
+  },
+  "proc_r": false,
+  "proc_python": false,
+  "packages": [
+    {
+      "name": "logbook",
+      "installed": "0.1.0"
+    },
+    {
+      "name": "pdv",
+      "installed": null
+    },
+    {
+      "name": "parity",
+      "installed": "0.1.0"
+    },
+    {
+      "name": "runrecord",
+      "installed": null
+    },
+    {
+      "name": "handoff",
+      "installed": null
+    },
+    {
+      "name": "tandemdeploy",
+      "installed": null
+    }
+  ]
+}
